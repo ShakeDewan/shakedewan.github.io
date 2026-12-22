@@ -1,6 +1,6 @@
 # Public Redirect Repo
 
-This public repository exists only to redirect `shakedewan.github.io` traffic to `shakedewan.com`.
+This public repository exists only to redirect `shakedewan.github.io` traffic to `askshake.com`.
 
 The actual site source now lives in the private repository:
 
